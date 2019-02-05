@@ -52,13 +52,18 @@ input[class^='inputs'] -> get input node(s) with attribute=class attribute_value
 
 input[class='displayed-class']
 input[class$='class'] -> get input node(s) with attribute=class attribute_value ends with 'class' 
-input[class*='displayed-class'] -> get input node(s) with attribute=class attribute_value contains 'displayed-class'
+input[class*='displayed-class'] -> input node(s) with attribute=class attribute_value contains 'displayed-class'
 ```
 ### Finding Children
-
+```
 fieldset
+
 fieldset>table -> direct child of fieldset called table
+
 fieldset>#product -> fieldset child with id='product'
+
 fieldset>button -> direct child of fieldset called button
+
 fieldset>a
 fieldset>input#name -> fieldset child called input with id='name'
+```
