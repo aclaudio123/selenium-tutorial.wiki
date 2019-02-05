@@ -14,11 +14,21 @@ Open terminal:
 Click command + space keys and type terminal. This will open terminal
 
 Open .bash_profile file:
-1. On terminal, type `nano ~/.bash_profile`
-2. Inside the file, type: `PATH="absolute_path_of_your_libs_directory:${PATH}"`
+1. On terminal, type 
+```
+nano ~/.bash_profile
+
+or open as text editor
+open ~/.bash_profile
+```
+2. Inside the file, type: 
+```
+PATH="absolute_path_of_your_libs_directory:${PATH}"
+export PATH
+```
 3. Save the file: `ctrl + o`
 5. Exit the file: `ctrl + x`
-6. Source the file by typing this on terminal `source ~/.bash_profile`
+6. Source the file by typing this on terminal `source ~/.bash_profile` or restart your system
 
 
 ### Windows Setup
@@ -31,4 +41,7 @@ Open .bash_profile file:
 6. Restart the system.
 
 NOTE: Multiple directories need to be separated by semi colon.
-Example: ```C:\Program Files; C:\Users\username\workspace\libs```
+Example: 
+```
+C:\Program Files; C:\Users\username\workspace\libs
+```
