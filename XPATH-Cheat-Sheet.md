@@ -1,7 +1,5 @@
 ## XPATH Cheat Sheet
-Every element does not have an id -> static id, unique name, unique link text. For those elements we need to build xpath to find and then perform actions on them.
-Whatever we use to find an element, id, name, xpath -> It should always be unique.
-It should only find one matching node unless we want to capture a list of elements.
+EIt's important to know that not every element on a page would have a static id, unique name, unique link text etc. For those elements without unique identifiers, we need to build customized CSS selectors or XPath to find and perform actions on them. Whatever we use, it should always be unique and find one matching node unless we want to capture a list of elements.
 
 Difference between single ‘/’ or double ‘//’
 
