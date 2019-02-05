@@ -67,3 +67,7 @@ fieldset>button -> direct child of fieldset called button
 fieldset>a
 fieldset>input#name -> fieldset child called input with id='name'
 ```
+
+For more CSS tips:
+
+http://saucelabs.com/resources/articles/selenium-tips-css-selectors
