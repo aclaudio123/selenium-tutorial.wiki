@@ -71,3 +71,9 @@ Find the price of the course “Python Programming Language”
 **Solution:**
 
 //table[@id='product']//td[text()='Python Programming Language']//following-sibling::td
+
+<br>
+<br>
+For more CSS tips:
+
+http://saucelabs.com/resources/articles/selenium-tips-css-selectors
